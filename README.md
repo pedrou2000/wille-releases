@@ -1,4 +1,4 @@
-# mast-releases
+# wille-releases
 
-Published builds of Mast Self-Control, a personal Android app. Devices that run it
-fetch `version.txt` and `mast.apk` from here to update themselves.
+Published builds of Wille, a personal Android app. Devices that run it fetch
+`version.txt` and `wille.apk` from here to update themselves.
